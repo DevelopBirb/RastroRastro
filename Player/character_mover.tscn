@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://qtcy0fpxite4"]
+
+[ext_resource type="Script" uid="uid://dyhpdfuue80ui" path="res://Player/character_mover.gd" id="1_slvwx"]
+
+[node name="CharacterMover" type="Node3D"]
+script = ExtResource("1_slvwx")

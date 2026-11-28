@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://egm3ii1wm32n"]
+
+[ext_resource type="PackedScene" uid="uid://iebh5w7dvpd4" path="res://3D_assets/juego_rastro_base.blend" id="1_tfc0x"]
+[ext_resource type="PackedScene" uid="uid://by1dl525xvtl6" path="res://Player/player.tscn" id="2_af8j8"]
+[ext_resource type="Script" uid="uid://d3gancjedgbn0" path="res://Level/game_manager.gd" id="3_36uqs"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_af8j8"]
+sky_top_color = Color(0.11930575, 0.5800016, 0.815721, 1)
+sky_horizon_color = Color(0.6367126, 0.73653966, 0.8167057, 1)
+ground_bottom_color = Color(0.20881301, 0.14742541, 0.23237035, 1)
+ground_horizon_color = Color(0.6367126, 0.73653966, 0.8167057, 1)
+energy_multiplier = 0.85
+
+[sub_resource type="Sky" id="Sky_36uqs"]
+sky_material = SubResource("ProceduralSkyMaterial_af8j8")
+
+[sub_resource type="Environment" id="Environment_h04ga"]
+background_mode = 2
+sky = SubResource("Sky_36uqs")
+ssao_enabled = true
+
+[node name="MainRastroWorld" type="Node3D" unique_id=1180154949]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1878820118]
+environment = SubResource("Environment_h04ga")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1016934369]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+light_color = Color(0.8704214, 0.84925973, 0.7920933, 1)
+shadow_enabled = true
+
+[node name="juego_rastro_base" parent="." unique_id=580046845 instance=ExtResource("1_tfc0x")]
+
+[node name="player" parent="." unique_id=1625548442 instance=ExtResource("2_af8j8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.60637975, 0, 0.4780066)
+
+[node name="GameManager" type="Node3D" parent="." unique_id=417106781]
+script = ExtResource("3_36uqs")
