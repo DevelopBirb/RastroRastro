@@ -63,7 +63,11 @@ func _physics_process(delta: float) -> void:
 	var input_dir = Input.get_vector("move_left", "move_right", "move_forwards", "move_backwards")
 	var move_dir = (transform.basis * Vector3(input_dir.x, 0, input_dir.y)).normalized()
 	
+	if Input.is_action_pressed("hold"):
+		move_dir = Vector3.ZERO
+	
 	character_mover.set_move_dir(move_dir)
+	
 	if Input.is_action_just_pressed("jump"):
 		character_mover.jump()
 
