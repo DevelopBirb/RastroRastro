@@ -100,11 +100,14 @@ shadow_enabled = true
 
 [node name="juego_rastro_base" parent="." unique_id=580046845 instance=ExtResource("1_tfc0x")]
 
-[node name="StaticBody3D" parent="juego_rastro_base/GroundBase" parent_id_path=PackedInt32Array(580046845, 2070530629) index="0" unique_id=1682346537]
+[node name="GroundBase" parent="juego_rastro_base" index="10" unique_id=1737393040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014923513, -1.190794, -0.008152485)
+
+[node name="StaticBody3D" parent="juego_rastro_base/GroundBase" index="0" unique_id=818367360]
 collision_layer = 2
 collision_mask = 2
 
-[node name="juego-objeto" parent="juego_rastro_base" index="10" unique_id=386965356 groups=["interactable"]]
+[node name="juego-objeto" parent="juego_rastro_base" index="11" unique_id=1701463948 groups=["interactable"]]
 
 [node name="juego-objeto2" type="MeshInstance3D" parent="juego_rastro_base" unique_id=397113679 groups=["interactable"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5972395, 0.062639475, 29.821377)
