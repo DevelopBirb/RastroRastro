@@ -32,3 +32,8 @@ script = ExtResource("4_k53q1")
 [node name="ObjectHolder" type="Node3D" parent="Camera3D" unique_id=1195266696]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.85611624)
 script = ExtResource("4_gwnis")
+
+[node name="CameraResetTimer" type="Timer" parent="." unique_id=1096973454]
+wait_time = 10800.0
+
+[connection signal="timeout" from="CameraResetTimer" to="." method="_on_camera_reset_timer_timeout"]

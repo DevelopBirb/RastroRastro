@@ -15,10 +15,15 @@ var det_int_transform
 
 @onready var object_holder: Node3D = $"../ObjectHolder"
 
+@export var ring_angles_deg: Array[float] = [3.0, 7.0]  # cone half-angles of each ring
+@export var rays_per_ring := 8
+
+var side_rays: Array[RayCast3D] = []
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	led_udp.set_dest_address(LED_HOST, LED_PORT)
-
+	_build_side_rays()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
@@ -30,20 +35,64 @@ func _process(_delta: float) -> void:
 	detected_interactable = _detect_interactable()
 	_update_led(_delta)
 
-func _detect_interactable() -> Node3D:
-	if is_colliding():
-		var collider_object = get_collider()
-		if collider_object.is_in_group("interactable"):
-			print("found ", collider_object)
-			return collider_object
-		if collider_object.get_parent().is_in_group("interactable"):
-			print("found ", collider_object)
-			return collider_object.get_parent()
-		if collider_object.get_parent().get_parent().is_in_group("interactable"):
-			print("found ", collider_object)
-			return collider_object.get_parent().get_parent()
-	return null
+func _build_side_rays() -> void:
+	var reach := absf(target_position.z)  # main ray must point along -Z, e.g. (0, 0, -3)
+	var player := _find_collision_ancestor()
+	for angle in ring_angles_deg:
+		var radius := tan(deg_to_rad(angle)) * reach
+		for i in rays_per_ring:
+			var a := TAU * i / rays_per_ring
+			var ray := RayCast3D.new()
+			ray.target_position = Vector3(cos(a) * radius, sin(a) * radius, target_position.z)
+			ray.collision_mask = collision_mask
+			ray.collide_with_areas = collide_with_areas
+			ray.collide_with_bodies = collide_with_bodies
+			if player:
+				ray.add_exception(player)  # child rays don't get exclude_parent
+			add_child(ray)
+			side_rays.append(ray)
 
+func _find_collision_ancestor() -> CollisionObject3D:
+	var n := get_parent()
+	while n != null and not n is CollisionObject3D:
+		n = n.get_parent()
+	return n as CollisionObject3D
+
+func _detect_interactable() -> Node3D:
+	# 1. The center ray always wins
+	var center := _interactable_from(self)
+	if center != null:
+		return center
+
+	# 2. Otherwise, among the side rays, take the object closest to the crosshair
+	var forward := -global_basis.z
+	var origin := global_position
+	var best: Node3D = null
+	var best_dot := -1.0
+	for ray in side_rays:
+		var target := _interactable_from(ray)
+		if target == null:
+			continue
+		var d := forward.dot((target.global_position - origin).normalized())
+		if d > best_dot:
+			best_dot = d
+			best = target
+	return best
+
+func _interactable_from(ray: RayCast3D) -> Node3D:
+	if not ray.is_colliding():
+		return null
+	var target := _find_interactable(ray.get_collider() as Node)
+	if target == null or target.get_parent() == object_holder:
+		return null  # ignore the object you're already holding
+	return target
+
+func _find_interactable(node: Node) -> Node3D:
+	while node != null:
+		if node.is_in_group("interactable"):
+			return node
+		node = node.get_parent()
+	return null
 func object_pickup() -> void:
 	if detected_interactable != null:
 		det_int_parent = detected_interactable.get_parent()
