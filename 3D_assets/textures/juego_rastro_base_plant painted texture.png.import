@@ -2,20 +2,20 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dtytaldpqftgo"
-path.s3tc="res://.godot/imported/juego_rastro_base_plants descampado.png-189e37eb15b28daa1b5f60371cf46924.s3tc.ctex"
+uid="uid://y7rjxbrqhsjg"
+path.s3tc="res://.godot/imported/juego_rastro_base_plant painted texture.png-c031d65ef9b1e3973edca6473672d9ea.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
 generator_parameters={
-"md5": "2572ff7133cfd5872b88fd7b7cacd05d"
+"md5": "a6ecc08016cff5d05a80e6a2e9d82143"
 }
 
 [deps]
 
-source_file="res://3D_assets/juego_rastro_base_plants descampado.png"
-dest_files=["res://.godot/imported/juego_rastro_base_plants descampado.png-189e37eb15b28daa1b5f60371cf46924.s3tc.ctex"]
+source_file="res://3D_assets/textures/juego_rastro_base_plant painted texture.png"
+dest_files=["res://.godot/imported/juego_rastro_base_plant painted texture.png-c031d65ef9b1e3973edca6473672d9ea.s3tc.ctex"]
 
 [params]
 
