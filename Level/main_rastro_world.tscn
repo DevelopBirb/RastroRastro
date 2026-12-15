@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://by1dl525xvtl6" path="res://Player/player.tscn" id="2_af8j8"]
 [ext_resource type="Texture2D" uid="uid://c0ahoo8xxlvbb" path="res://3D_assets/textures/Document.png" id="2_h04ga"]
 [ext_resource type="Script" uid="uid://d3gancjedgbn0" path="res://Level/game_manager.gd" id="3_36uqs"]
+[ext_resource type="AudioStream" uid="uid://d2fhvtfd3v8fl" path="res://audio_assets/rastro_ambient/ambiente-converted.wav" id="5_bwuqe"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_af8j8"]
 sky_top_color = Color(0.11930575, 0.5800016, 0.815721, 1)
@@ -100,14 +101,14 @@ shadow_enabled = true
 
 [node name="juego_rastro_base" parent="." unique_id=580046845 instance=ExtResource("1_tfc0x")]
 
-[node name="GroundBase" parent="juego_rastro_base" index="13" unique_id=1353459571]
+[node name="GroundBase" parent="juego_rastro_base" index="42" unique_id=247088547]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014923513, -1.190794, -0.008152485)
 
-[node name="StaticBody3D" parent="juego_rastro_base/GroundBase" index="0" unique_id=119947277]
+[node name="StaticBody3D" parent="juego_rastro_base/GroundBase" index="0" unique_id=1145080129]
 collision_layer = 2
 collision_mask = 2
 
-[node name="juego-objeto" parent="juego_rastro_base" index="17" unique_id=538444698 groups=["interactable"]]
+[node name="juego-objeto" parent="juego_rastro_base" index="49" unique_id=1602294175 groups=["interactable"]]
 
 [node name="juego-objeto2" type="MeshInstance3D" parent="juego_rastro_base" unique_id=397113679 groups=["interactable"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5972395, 0.062639475, 29.821377)
@@ -135,7 +136,8 @@ mesh = SubResource("BoxMesh_whbvw")
 [node name="Audio" type="Node3D" parent="." unique_id=1733600420]
 
 [node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Audio" unique_id=1157027384]
-unit_size = 1.78
+stream = ExtResource("5_bwuqe")
+unit_size = 1.2
 autoplay = true
 
 [editable path="juego_rastro_base"]
