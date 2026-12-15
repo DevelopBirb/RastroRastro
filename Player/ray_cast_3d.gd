@@ -14,6 +14,10 @@ var det_int_parent
 var det_int_transform
 
 @onready var object_holder: Node3D = $"../ObjectHolder"
+@onready var pickup_release_audio: AudioStreamPlayer3D = $"../../PickupReleaseAudio"
+@onready var object_audio: AudioStreamPlayer3D = $"../../ObjectAudio"
+
+
 
 @export var ring_angles_deg: Array[float] = [3.0, 7.0]  # cone half-angles of each ring
 @export var rays_per_ring := 8
@@ -93,6 +97,10 @@ func _find_interactable(node: Node) -> Node3D:
 			return node
 		node = node.get_parent()
 	return null
+
+func _find_info(object : Node) -> Node3D:
+	return object.get_node_or_null("ObjectInfo")
+
 func object_pickup() -> void:
 	if detected_interactable != null:
 		det_int_parent = detected_interactable.get_parent()
@@ -100,6 +108,15 @@ func object_pickup() -> void:
 		detected_interactable.reparent(object_holder)
 		detected_interactable.owner = object_holder
 		detected_interactable.transform = Transform3D.IDENTITY
+		
+		var obj_info = _find_info(detected_interactable)
+		if obj_info:
+			object_audio.stream = obj_info.object_sound
+			object_audio.play()
+			pickup_release_audio.stream = obj_info.pickup_sound
+			pickup_release_audio.play()
+			
+			detected_interactable.scale = detected_interactable.scale * obj_info.hold_scale_factor
 	pass
 
 func object_release() -> void:
@@ -108,6 +125,12 @@ func object_release() -> void:
 		object_to_release.reparent(det_int_parent)
 		object_to_release.owner = det_int_parent
 		object_to_release.transform = det_int_transform
+		
+		var obj_info = _find_info(object_to_release)
+		if obj_info:
+			object_audio.stop()
+			pickup_release_audio.stream = obj_info.release_sound
+			pickup_release_audio.play()
 	pass
 
 func get_detected_interactable():

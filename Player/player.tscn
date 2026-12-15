@@ -30,10 +30,18 @@ target_position = Vector3(0, 0, -3)
 script = ExtResource("4_k53q1")
 
 [node name="ObjectHolder" type="Node3D" parent="Camera3D" unique_id=1195266696]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.85611624)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.5085411)
 script = ExtResource("4_gwnis")
 
 [node name="CameraResetTimer" type="Timer" parent="." unique_id=1096973454]
 wait_time = 10800.0
+
+[node name="AudioListener3D" type="AudioListener3D" parent="." unique_id=1973975193]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4899899, 0)
+current = true
+
+[node name="PickupReleaseAudio" type="AudioStreamPlayer3D" parent="." unique_id=508784787]
+
+[node name="ObjectAudio" type="AudioStreamPlayer3D" parent="." unique_id=712102340]
 
 [connection signal="timeout" from="CameraResetTimer" to="." method="_on_camera_reset_timer_timeout"]

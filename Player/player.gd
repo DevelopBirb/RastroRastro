@@ -9,7 +9,7 @@ extends CharacterBody3D
 @export var mouse_sensitivity_v := 0.15
  
 @export_group("Stick look")
-@export var stick_sensitivity := 1.0
+@export var stick_sensitivity := 2.0
 @export var zoom_stick_sensitivity := 0.5
 ## Seconds to reach full look speed from standstill. Releasing the stick stops instantly.
 @export var look_ramp_time := 0.25
@@ -20,7 +20,7 @@ extends CharacterBody3D
 @export var zoom_pitch_increase := 0.4
 @export var default_pitch := -0.7
 ## How quickly the pitch eases back inside the limits after zoom is released (higher = faster).
-@export var pitch_limit_return_speed := 6.0
+@export var pitch_limit_return_speed := 4.0
 @export var cam_reset_duration := 0.5
  
 const SPEED = 5.0
