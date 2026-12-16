@@ -21,6 +21,17 @@ background_mode = 2
 sky = SubResource("Sky_36uqs")
 ssao_enabled = true
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bwuqe"]
+resource_name = "skybox"
+cull_mode = 2
+disable_ambient_light = true
+albedo_texture = ExtResource("2_h04ga")
+roughness = 0.5
+emission_enabled = true
+emission = Color(0.008202022, 0.008202025, 0.008202025, 1)
+emission_texture = ExtResource("2_h04ga")
+metadata/_gltf_primary_texture_coord = 0
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3a7ep"]
 resource_name = "Base1"
 transparency = 2
@@ -101,14 +112,18 @@ shadow_enabled = true
 
 [node name="juego_rastro_base" parent="." unique_id=580046845 instance=ExtResource("1_tfc0x")]
 
-[node name="GroundBase" parent="juego_rastro_base" index="42" unique_id=247088547]
+[node name="Cube_043" parent="juego_rastro_base" index="60" unique_id=1273117327]
+cast_shadow = 0
+surface_material_override/0 = SubResource("StandardMaterial3D_bwuqe")
+
+[node name="GroundBase" parent="juego_rastro_base" index="98" unique_id=98367974]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014923513, -1.190794, -0.008152485)
 
-[node name="StaticBody3D" parent="juego_rastro_base/GroundBase" index="0" unique_id=1145080129]
+[node name="StaticBody3D" parent="juego_rastro_base/GroundBase" index="0" unique_id=1452126906]
 collision_layer = 2
 collision_mask = 2
 
-[node name="juego-objeto" parent="juego_rastro_base" index="49" unique_id=1602294175 groups=["interactable"]]
+[node name="juego-objeto" parent="juego_rastro_base" index="109" unique_id=1720139765 groups=["interactable"]]
 
 [node name="juego-objeto2" type="MeshInstance3D" parent="juego_rastro_base" unique_id=397113679 groups=["interactable"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5972395, 0.062639475, 29.821377)
