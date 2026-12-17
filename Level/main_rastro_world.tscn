@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://iebh5w7dvpd4" path="res://3D_assets/juego_rastro_base.blend" id="1_tfc0x"]
 [ext_resource type="PackedScene" uid="uid://by1dl525xvtl6" path="res://Player/player.tscn" id="2_af8j8"]
-[ext_resource type="Texture2D" uid="uid://c0ahoo8xxlvbb" path="res://3D_assets/textures/Document.png" id="2_h04ga"]
+[ext_resource type="Texture2D" uid="uid://b5ws08cghu5j0" path="res://3D_assets/textures/Document.png" id="2_h04ga"]
 [ext_resource type="Script" uid="uid://d3gancjedgbn0" path="res://Level/game_manager.gd" id="3_36uqs"]
 [ext_resource type="AudioStream" uid="uid://d2fhvtfd3v8fl" path="res://audio_assets/rastro_ambient/ambiente-converted.wav" id="5_bwuqe"]
 
@@ -106,24 +106,24 @@ data = PackedVector3Array(-0.17098367, -0.042303026, -0.17098051, -0.17098367, 0
 environment = SubResource("Environment_h04ga")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1016934369]
-transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+transform = Transform3D(-0.885282, 0.16502525, -0.4347901, -0.26641634, 0.5863413, 0.7650007, 0.38117987, 0.7930766, -0.47511205, 0, 0, 0)
 light_color = Color(0.8704214, 0.84925973, 0.7920933, 1)
 shadow_enabled = true
 
 [node name="juego_rastro_base" parent="." unique_id=580046845 instance=ExtResource("1_tfc0x")]
 
-[node name="Cube_043" parent="juego_rastro_base" index="60" unique_id=1273117327]
+[node name="Cube_043" parent="juego_rastro_base" index="38" unique_id=934520203]
 cast_shadow = 0
 surface_material_override/0 = SubResource("StandardMaterial3D_bwuqe")
 
-[node name="GroundBase" parent="juego_rastro_base" index="98" unique_id=98367974]
+[node name="GroundBase" parent="juego_rastro_base" index="59" unique_id=1731361285]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.014923513, -1.190794, -0.008152485)
 
-[node name="StaticBody3D" parent="juego_rastro_base/GroundBase" index="0" unique_id=1452126906]
+[node name="StaticBody3D" parent="juego_rastro_base/GroundBase" index="0" unique_id=1711349135]
 collision_layer = 2
 collision_mask = 2
 
-[node name="juego-objeto" parent="juego_rastro_base" index="109" unique_id=1720139765 groups=["interactable"]]
+[node name="juego-objeto" parent="juego_rastro_base" index="68" unique_id=750773279 groups=["interactable"]]
 
 [node name="juego-objeto2" type="MeshInstance3D" parent="juego_rastro_base" unique_id=397113679 groups=["interactable"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5972395, 0.062639475, 29.821377)

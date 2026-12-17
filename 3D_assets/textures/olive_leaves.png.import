@@ -2,13 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cuc1xmghjimuu"
+uid="uid://c1miep7m5nmgs"
 path.s3tc="res://.godot/imported/olive_leaves.png-a50fde693b77cb2bcec680ca7a0c46df.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={}
 
 [deps]
 

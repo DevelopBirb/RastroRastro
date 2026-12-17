@@ -2,13 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d4e5uv6223qai"
+uid="uid://bfvrk51yktbny"
 path.s3tc="res://.godot/imported/firesamurai.png-0cf7ce390655e7110a5839d25aceeae6.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={}
 
 [deps]
 

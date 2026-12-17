@@ -2,13 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bk3vj63p4ehcl"
+uid="uid://b8g30wlin3h8h"
 path.s3tc="res://.godot/imported/bonetexture.png-c4df4597d81f296cc9fe0b560f39ef61.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={}
 
 [deps]
 

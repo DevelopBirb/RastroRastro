@@ -2,13 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ctvl4t5qghv6i"
+uid="uid://bd6vmvvlyxrce"
 path.s3tc="res://.godot/imported/ermita3.png-af206771523ffb0188eee44d777294db.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={}
 
 [deps]
 

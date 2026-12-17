@@ -2,13 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://13kqjeoc8hyh"
+uid="uid://xgn7ju3yx6pv"
 path.s3tc="res://.godot/imported/textures for objects for ana.png-14d35b4aed5e1c210b47fbe84a72d7b2.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={}
 
 [deps]
 

@@ -2,13 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://csriqvilc51qy"
+uid="uid://76pcpokg4jbn"
 path.s3tc="res://.godot/imported/goya_greenday.png-4a0386fe176cee5b277425799661378c.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={}
 
 [deps]
 

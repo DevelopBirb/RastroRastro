@@ -2,13 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://q4wlr3d1sla1"
+uid="uid://bqu1yhw0qw1t"
 path.s3tc="res://.godot/imported/entornoIndustrialTexture.png-770d269b9a008c0513d83be6cc0f4e30.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={}
 
 [deps]
 

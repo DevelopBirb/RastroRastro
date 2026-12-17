@@ -2,13 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cdy8x1f13cqra"
+uid="uid://c44h2n5f4g1hh"
 path.s3tc="res://.godot/imported/fourthPoligonoTexture.png-59e0fb1880e00cdcbd46fbafa54257a5.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={}
 
 [deps]
 

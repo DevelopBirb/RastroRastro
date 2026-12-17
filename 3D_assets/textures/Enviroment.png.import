@@ -2,13 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cy6ti0sno3kdf"
+uid="uid://bv5j2os63gy7a"
 path.s3tc="res://.godot/imported/Enviroment.png-8b6b1d9105699d1a6f68117ef61f662b.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={}
 
 [deps]
 

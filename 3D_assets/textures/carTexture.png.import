@@ -2,13 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://1pq2vvn75q5q"
+uid="uid://2fe47k3x3wd"
 path.s3tc="res://.godot/imported/carTexture.png-fce93067780672a4ec27113d55af2cdf.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={}
 
 [deps]
 

@@ -2,13 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://sfc1pxmk0ou1"
+uid="uid://bvokuu3su1e84"
 path.s3tc="res://.godot/imported/giantskeletontexture.png-149ff6a36e16f9ff7d7bff9b2655e11b.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={}
 
 [deps]
 

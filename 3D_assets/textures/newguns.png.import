@@ -2,13 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://lh3m6ayhjy28"
+uid="uid://ctnl8tl1pxuak"
 path.s3tc="res://.godot/imported/newguns.png-d114bc2e4b14ec18c3253f15823c16a0.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
 }
-generator_parameters={}
 
 [deps]
 
