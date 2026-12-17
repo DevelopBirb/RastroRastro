@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://q4wlr3d1sla1"
 path.s3tc="res://.godot/imported/entornoIndustrialTexture.png-fb44be196f6bbf39ba2088da6719b9a3.s3tc.ctex"
+path.etc2="res://.godot/imported/entornoIndustrialTexture.png-fb44be196f6bbf39ba2088da6719b9a3.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://3D_assets/textures-old/entornoIndustrialTexture.png"
-dest_files=["res://.godot/imported/entornoIndustrialTexture.png-fb44be196f6bbf39ba2088da6719b9a3.s3tc.ctex"]
+dest_files=["res://.godot/imported/entornoIndustrialTexture.png-fb44be196f6bbf39ba2088da6719b9a3.s3tc.ctex", "res://.godot/imported/entornoIndustrialTexture.png-fb44be196f6bbf39ba2088da6719b9a3.etc2.ctex"]
 
 [params]
 

@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ohcmnq11hayl"
 path.s3tc="res://.godot/imported/plant painted texture.png-d8d7c8aeb2038891e18382b8a7219f5e.s3tc.ctex"
+path.etc2="res://.godot/imported/plant painted texture.png-d8d7c8aeb2038891e18382b8a7219f5e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://3D_assets/textures-old/plant painted texture.png"
-dest_files=["res://.godot/imported/plant painted texture.png-d8d7c8aeb2038891e18382b8a7219f5e.s3tc.ctex"]
+dest_files=["res://.godot/imported/plant painted texture.png-d8d7c8aeb2038891e18382b8a7219f5e.s3tc.ctex", "res://.godot/imported/plant painted texture.png-d8d7c8aeb2038891e18382b8a7219f5e.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://2wt11pwujmx7"
 path.s3tc="res://.godot/imported/ermita2.png-677e0e7d50c8b16c07bf2767bc6967a9.s3tc.ctex"
+path.etc2="res://.godot/imported/ermita2.png-677e0e7d50c8b16c07bf2767bc6967a9.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://3D_assets/textures-old/ermita2.png"
-dest_files=["res://.godot/imported/ermita2.png-677e0e7d50c8b16c07bf2767bc6967a9.s3tc.ctex"]
+dest_files=["res://.godot/imported/ermita2.png-677e0e7d50c8b16c07bf2767bc6967a9.s3tc.ctex", "res://.godot/imported/ermita2.png-677e0e7d50c8b16c07bf2767bc6967a9.etc2.ctex"]
 
 [params]
 

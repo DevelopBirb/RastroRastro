@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cdy8x1f13cqra"
 path.s3tc="res://.godot/imported/fourthPoligonoTexture.png-30a48803961ba03f7b289e64cee3c9b6.s3tc.ctex"
+path.etc2="res://.godot/imported/fourthPoligonoTexture.png-30a48803961ba03f7b289e64cee3c9b6.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://3D_assets/textures-old/fourthPoligonoTexture.png"
-dest_files=["res://.godot/imported/fourthPoligonoTexture.png-30a48803961ba03f7b289e64cee3c9b6.s3tc.ctex"]
+dest_files=["res://.godot/imported/fourthPoligonoTexture.png-30a48803961ba03f7b289e64cee3c9b6.s3tc.ctex", "res://.godot/imported/fourthPoligonoTexture.png-30a48803961ba03f7b289e64cee3c9b6.etc2.ctex"]
 
 [params]
 

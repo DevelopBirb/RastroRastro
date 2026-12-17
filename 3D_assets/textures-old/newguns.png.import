@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://lh3m6ayhjy28"
 path.s3tc="res://.godot/imported/newguns.png-e918a2cf8b9aa8d3d92405ca83952d41.s3tc.ctex"
+path.etc2="res://.godot/imported/newguns.png-e918a2cf8b9aa8d3d92405ca83952d41.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://3D_assets/textures-old/newguns.png"
-dest_files=["res://.godot/imported/newguns.png-e918a2cf8b9aa8d3d92405ca83952d41.s3tc.ctex"]
+dest_files=["res://.godot/imported/newguns.png-e918a2cf8b9aa8d3d92405ca83952d41.s3tc.ctex", "res://.godot/imported/newguns.png-e918a2cf8b9aa8d3d92405ca83952d41.etc2.ctex"]
 
 [params]
 

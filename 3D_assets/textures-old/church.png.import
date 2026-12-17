@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c2hu4vprvisff"
 path.s3tc="res://.godot/imported/church.png-7361fe535c5d7ea1b1a96cc7535499a3.s3tc.ctex"
+path.etc2="res://.godot/imported/church.png-7361fe535c5d7ea1b1a96cc7535499a3.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://3D_assets/textures-old/church.png"
-dest_files=["res://.godot/imported/church.png-7361fe535c5d7ea1b1a96cc7535499a3.s3tc.ctex"]
+dest_files=["res://.godot/imported/church.png-7361fe535c5d7ea1b1a96cc7535499a3.s3tc.ctex", "res://.godot/imported/church.png-7361fe535c5d7ea1b1a96cc7535499a3.etc2.ctex"]
 
 [params]
 

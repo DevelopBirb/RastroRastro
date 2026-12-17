@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://7o4fsmm3i1cj"
 path.s3tc="res://.godot/imported/colonialEntityBuildings.png-28ed82935d4e4fa0fd73acdac24fb880.s3tc.ctex"
+path.etc2="res://.godot/imported/colonialEntityBuildings.png-28ed82935d4e4fa0fd73acdac24fb880.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://3D_assets/textures-old/colonialEntityBuildings.png"
-dest_files=["res://.godot/imported/colonialEntityBuildings.png-28ed82935d4e4fa0fd73acdac24fb880.s3tc.ctex"]
+dest_files=["res://.godot/imported/colonialEntityBuildings.png-28ed82935d4e4fa0fd73acdac24fb880.s3tc.ctex", "res://.godot/imported/colonialEntityBuildings.png-28ed82935d4e4fa0fd73acdac24fb880.etc2.ctex"]
 
 [params]
 

@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://biihiy8wc21hq"
 path.s3tc="res://.godot/imported/plants descampado.png-96dcce4eb5372091dc20a45292efdb77.s3tc.ctex"
+path.etc2="res://.godot/imported/plants descampado.png-96dcce4eb5372091dc20a45292efdb77.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://3D_assets/textures-old/plants descampado.png"
-dest_files=["res://.godot/imported/plants descampado.png-96dcce4eb5372091dc20a45292efdb77.s3tc.ctex"]
+dest_files=["res://.godot/imported/plants descampado.png-96dcce4eb5372091dc20a45292efdb77.s3tc.ctex", "res://.godot/imported/plants descampado.png-96dcce4eb5372091dc20a45292efdb77.etc2.ctex"]
 
 [params]
 

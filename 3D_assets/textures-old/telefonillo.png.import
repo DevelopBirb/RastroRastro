@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://cpm6p3faav8lg"
 path.s3tc="res://.godot/imported/telefonillo.png-ff504c34f9425b67896fc331aca3f6fe.s3tc.ctex"
+path.etc2="res://.godot/imported/telefonillo.png-ff504c34f9425b67896fc331aca3f6fe.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://3D_assets/textures-old/telefonillo.png"
-dest_files=["res://.godot/imported/telefonillo.png-ff504c34f9425b67896fc331aca3f6fe.s3tc.ctex"]
+dest_files=["res://.godot/imported/telefonillo.png-ff504c34f9425b67896fc331aca3f6fe.s3tc.ctex", "res://.godot/imported/telefonillo.png-ff504c34f9425b67896fc331aca3f6fe.etc2.ctex"]
 
 [params]
 

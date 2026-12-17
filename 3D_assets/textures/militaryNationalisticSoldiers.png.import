@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c212561d7uew5"
 path.s3tc="res://.godot/imported/militaryNationalisticSoldiers.png-925abf24c2f2bb78922337042a6268f8.s3tc.ctex"
+path.etc2="res://.godot/imported/militaryNationalisticSoldiers.png-925abf24c2f2bb78922337042a6268f8.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://3D_assets/textures/militaryNationalisticSoldiers.png"
-dest_files=["res://.godot/imported/militaryNationalisticSoldiers.png-925abf24c2f2bb78922337042a6268f8.s3tc.ctex"]
+dest_files=["res://.godot/imported/militaryNationalisticSoldiers.png-925abf24c2f2bb78922337042a6268f8.s3tc.ctex", "res://.godot/imported/militaryNationalisticSoldiers.png-925abf24c2f2bb78922337042a6268f8.etc2.ctex"]
 
 [params]
 

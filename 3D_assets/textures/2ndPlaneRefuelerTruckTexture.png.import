@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dj5qccg7wxqu8"
 path.s3tc="res://.godot/imported/2ndPlaneRefuelerTruckTexture.png-5be03dd83662f2b98d80f51dcff92be3.s3tc.ctex"
+path.etc2="res://.godot/imported/2ndPlaneRefuelerTruckTexture.png-5be03dd83662f2b98d80f51dcff92be3.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://3D_assets/textures/2ndPlaneRefuelerTruckTexture.png"
-dest_files=["res://.godot/imported/2ndPlaneRefuelerTruckTexture.png-5be03dd83662f2b98d80f51dcff92be3.s3tc.ctex"]
+dest_files=["res://.godot/imported/2ndPlaneRefuelerTruckTexture.png-5be03dd83662f2b98d80f51dcff92be3.s3tc.ctex", "res://.godot/imported/2ndPlaneRefuelerTruckTexture.png-5be03dd83662f2b98d80f51dcff92be3.etc2.ctex"]
 
 [params]
 

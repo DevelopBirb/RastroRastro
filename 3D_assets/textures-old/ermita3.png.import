@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ctvl4t5qghv6i"
 path.s3tc="res://.godot/imported/ermita3.png-342fa59abff147a11495bdfe1fb127e0.s3tc.ctex"
+path.etc2="res://.godot/imported/ermita3.png-342fa59abff147a11495bdfe1fb127e0.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://3D_assets/textures-old/ermita3.png"
-dest_files=["res://.godot/imported/ermita3.png-342fa59abff147a11495bdfe1fb127e0.s3tc.ctex"]
+dest_files=["res://.godot/imported/ermita3.png-342fa59abff147a11495bdfe1fb127e0.s3tc.ctex", "res://.godot/imported/ermita3.png-342fa59abff147a11495bdfe1fb127e0.etc2.ctex"]
 
 [params]
 

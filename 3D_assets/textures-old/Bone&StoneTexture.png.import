@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://ddnnqbfdg1m1o"
 path.s3tc="res://.godot/imported/Bone&StoneTexture.png-c0b6f328acedcca793efc3200464a0ab.s3tc.ctex"
+path.etc2="res://.godot/imported/Bone&StoneTexture.png-c0b6f328acedcca793efc3200464a0ab.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://3D_assets/textures-old/Bone&StoneTexture.png"
-dest_files=["res://.godot/imported/Bone&StoneTexture.png-c0b6f328acedcca793efc3200464a0ab.s3tc.ctex"]
+dest_files=["res://.godot/imported/Bone&StoneTexture.png-c0b6f328acedcca793efc3200464a0ab.s3tc.ctex", "res://.godot/imported/Bone&StoneTexture.png-c0b6f328acedcca793efc3200464a0ab.etc2.ctex"]
 
 [params]
 

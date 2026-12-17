@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://4mjh2na4lbs3"
 path.s3tc="res://.godot/imported/beetlesPaintings.png-f2964823604df09f9d22c43edcae5004.s3tc.ctex"
+path.etc2="res://.godot/imported/beetlesPaintings.png-f2964823604df09f9d22c43edcae5004.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://3D_assets/textures/beetlesPaintings.png"
-dest_files=["res://.godot/imported/beetlesPaintings.png-f2964823604df09f9d22c43edcae5004.s3tc.ctex"]
+dest_files=["res://.godot/imported/beetlesPaintings.png-f2964823604df09f9d22c43edcae5004.s3tc.ctex", "res://.godot/imported/beetlesPaintings.png-f2964823604df09f9d22c43edcae5004.etc2.ctex"]
 
 [params]
 

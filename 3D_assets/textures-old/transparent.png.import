@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://c1syr08g3cy4c"
 path.s3tc="res://.godot/imported/transparent.png-e13d27ae7cbb3dfbc2d465e4fd1b4cef.s3tc.ctex"
+path.etc2="res://.godot/imported/transparent.png-e13d27ae7cbb3dfbc2d465e4fd1b4cef.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://3D_assets/textures-old/transparent.png"
-dest_files=["res://.godot/imported/transparent.png-e13d27ae7cbb3dfbc2d465e4fd1b4cef.s3tc.ctex"]
+dest_files=["res://.godot/imported/transparent.png-e13d27ae7cbb3dfbc2d465e4fd1b4cef.s3tc.ctex", "res://.godot/imported/transparent.png-e13d27ae7cbb3dfbc2d465e4fd1b4cef.etc2.ctex"]
 
 [params]
 

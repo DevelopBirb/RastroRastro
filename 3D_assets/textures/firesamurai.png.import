@@ -4,15 +4,16 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://bfvrk51yktbny"
 path.s3tc="res://.godot/imported/firesamurai.png-0cf7ce390655e7110a5839d25aceeae6.s3tc.ctex"
+path.etc2="res://.godot/imported/firesamurai.png-0cf7ce390655e7110a5839d25aceeae6.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://3D_assets/textures/firesamurai.png"
-dest_files=["res://.godot/imported/firesamurai.png-0cf7ce390655e7110a5839d25aceeae6.s3tc.ctex"]
+dest_files=["res://.godot/imported/firesamurai.png-0cf7ce390655e7110a5839d25aceeae6.s3tc.ctex", "res://.godot/imported/firesamurai.png-0cf7ce390655e7110a5839d25aceeae6.etc2.ctex"]
 
 [params]
 

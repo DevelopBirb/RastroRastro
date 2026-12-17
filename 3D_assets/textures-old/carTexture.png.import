@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://1pq2vvn75q5q"
 path.s3tc="res://.godot/imported/carTexture.png-5b14e2c8e03fc2684fd5a878a0f1bcf2.s3tc.ctex"
+path.etc2="res://.godot/imported/carTexture.png-5b14e2c8e03fc2684fd5a878a0f1bcf2.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://3D_assets/textures-old/carTexture.png"
-dest_files=["res://.godot/imported/carTexture.png-5b14e2c8e03fc2684fd5a878a0f1bcf2.s3tc.ctex"]
+dest_files=["res://.godot/imported/carTexture.png-5b14e2c8e03fc2684fd5a878a0f1bcf2.s3tc.ctex", "res://.godot/imported/carTexture.png-5b14e2c8e03fc2684fd5a878a0f1bcf2.etc2.ctex"]
 
 [params]
 

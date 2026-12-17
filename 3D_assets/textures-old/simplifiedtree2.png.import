@@ -4,8 +4,9 @@ importer="texture"
 type="CompressedTexture2D"
 uid="uid://dr75tayv1fdgn"
 path.s3tc="res://.godot/imported/simplifiedtree2.png-38a78ee500e6e9a874a7a5e96b26991e.s3tc.ctex"
+path.etc2="res://.godot/imported/simplifiedtree2.png-38a78ee500e6e9a874a7a5e96b26991e.etc2.ctex"
 metadata={
-"imported_formats": ["s3tc_bptc"],
+"imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
 }
 generator_parameters={}
@@ -13,7 +14,7 @@ generator_parameters={}
 [deps]
 
 source_file="res://3D_assets/textures-old/simplifiedtree2.png"
-dest_files=["res://.godot/imported/simplifiedtree2.png-38a78ee500e6e9a874a7a5e96b26991e.s3tc.ctex"]
+dest_files=["res://.godot/imported/simplifiedtree2.png-38a78ee500e6e9a874a7a5e96b26991e.s3tc.ctex", "res://.godot/imported/simplifiedtree2.png-38a78ee500e6e9a874a7a5e96b26991e.etc2.ctex"]
 
 [params]
 
