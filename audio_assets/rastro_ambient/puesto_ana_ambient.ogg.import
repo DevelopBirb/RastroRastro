@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/puesto_ana_ambient.ogg-d56a21ae9453e8f3cb499c
 
 [params]
 
-loop=false
+loop=true
 loop_offset=0
 bpm=0
 beat_count=0

@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/objeto_raro_extrangero_ambient.wav-c756535cfa
 
 [params]
 
-force/8_bit=false
+force/8_bit=true
 force/mono=false
 force/max_rate=false
 force/max_rate_hz=44100

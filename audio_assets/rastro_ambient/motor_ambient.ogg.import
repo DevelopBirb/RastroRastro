@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/motor_ambient.ogg-047a29f645b6799152915827e7a
 
 [params]
 
-loop=false
+loop=true
 loop_offset=0
 bpm=0
 beat_count=0
