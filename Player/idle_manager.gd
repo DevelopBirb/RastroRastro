@@ -25,7 +25,7 @@ func _input(event: InputEvent) -> void:
 	reset_timer.start()
 	if silenced:
 		silenced = false
-		_fade(0.0, fade_in_time)
+		_fade(6.0, fade_in_time)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

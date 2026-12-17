@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d0d3glcuwt6ch"
-path="res://.godot/imported/plants2.png-87cf6328796e7831a9124d3e0146130d.ctex"
+uid="uid://fv4klhdsl7m8"
+path="res://.godot/imported/arboles_postes.png-c65ae032093dc3cf2eb53bc867a86722.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://3D_assets/textures-old/plants2.png"
-dest_files=["res://.godot/imported/plants2.png-87cf6328796e7831a9124d3e0146130d.ctex"]
+source_file="res://3D_assets/textures/arboles_postes.png"
+dest_files=["res://.godot/imported/arboles_postes.png-c65ae032093dc3cf2eb53bc867a86722.ctex"]
 
 [params]
 

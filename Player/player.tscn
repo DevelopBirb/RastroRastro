@@ -49,9 +49,11 @@ script = ExtResource("6_fhl08")
 
 [node name="SilenceTimer" type="Timer" parent="IdleManager" unique_id=295184321]
 wait_time = 120.0
+autostart = true
 
 [node name="ResetTimer" type="Timer" parent="IdleManager" unique_id=416952112]
-wait_time = 600.0
+wait_time = 300.0
+autostart = true
 
 [connection signal="timeout" from="CameraResetTimer" to="." method="_on_camera_reset_timer_timeout"]
 [connection signal="timeout" from="IdleManager/SilenceTimer" to="IdleManager" method="_on_silence_timer_timeout"]
