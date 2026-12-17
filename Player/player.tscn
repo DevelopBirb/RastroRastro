@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://ba85k02v700ro" path="res://Player/camera_3d.gd" id="3_btcbx"]
 [ext_resource type="Script" uid="uid://ca3tiquxf2a62" path="res://Player/object_holder.gd" id="4_gwnis"]
 [ext_resource type="Script" uid="uid://caisjvocbcd1r" path="res://Player/ray_cast_3d.gd" id="4_k53q1"]
-[ext_resource type="Script" uid="uid://b2b31omjaly0v" path="res://Player/audio_listener_3d.gd" id="6_fhl08"]
+[ext_resource type="Script" uid="uid://b6ptloog8umuo" path="res://Player/idle_manager.gd" id="6_fhl08"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_3cksg"]
 radius = 0.2
@@ -39,13 +39,20 @@ wait_time = 10800.0
 
 [node name="AudioListener3D" type="AudioListener3D" parent="." unique_id=1973975193]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4899899, 0)
-current = true
-script = ExtResource("6_fhl08")
-
-[node name="Timer" type="Timer" parent="AudioListener3D" unique_id=953193335]
 
 [node name="PickupReleaseAudio" type="AudioStreamPlayer3D" parent="." unique_id=508784787]
 
 [node name="ObjectAudio" type="AudioStreamPlayer3D" parent="." unique_id=712102340]
 
+[node name="IdleManager" type="Node" parent="." unique_id=179825066]
+script = ExtResource("6_fhl08")
+
+[node name="SilenceTimer" type="Timer" parent="IdleManager" unique_id=295184321]
+wait_time = 120.0
+
+[node name="ResetTimer" type="Timer" parent="IdleManager" unique_id=416952112]
+wait_time = 600.0
+
 [connection signal="timeout" from="CameraResetTimer" to="." method="_on_camera_reset_timer_timeout"]
+[connection signal="timeout" from="IdleManager/SilenceTimer" to="IdleManager" method="_on_silence_timer_timeout"]
+[connection signal="timeout" from="IdleManager/ResetTimer" to="IdleManager" method="_on_reset_timer_timeout"]
